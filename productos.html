@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explorá accesorios deportivos y máquinas de gimnasio en ANTIF: mancuernas, pesas rusas, barras, discos, prensas y más."
+    />
+    <meta
+      name="keywords"
+      content="accesorios deportivos, gimnasio, máquinas de gym, mancuernas, pesas, entrenamiento, fitness, ANTIF, Buenos Aires"
+    />
+    <meta name="author" content="ANTIF" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="ANTIF | Productos" />
+    <meta
+      property="og:description"
+      content="Explorá accesorios deportivos y máquinas de gimnasio en ANTIF."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#111411" />
+    <title>ANTIF | Productos</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏋️</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="saltear" href="#contenido">Saltar al contenido</a>
+    <header>
+      <a class="logo" href="index.html" aria-label="ANTIF, ir al inicio"
+        >ANTIF<span>.</span></a
+      >
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li>
+            <a class="activo" aria-current="page" href="productos.html"
+              >Productos</a
+            >
+          </li>
+          <li><a href="index.html#resenas">Reseñas</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li>
+            <a class="enlace-carrito" href="carrito.html"
+              >Carrito
+              <span
+                class="contador-carrito"
+                aria-label="0 productos en el carrito"
+                >0</span
+              ></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="titulo-pagina">
+        <p class="etiqueta">ENCONTRÁ TU EQUIPO</p>
+        <h1>Productos</h1>
+        <p>Accesorios y máquinas para acompañarte en cada entrenamiento.</p>
+      </section>
+      <section class="contenedor" aria-labelledby="catalogo-titulo">
+        <h2 id="catalogo-titulo">Catálogo ANTIF</h2>
+        <div class="barra-catalogo">
+          <p id="estado-productos" aria-live="polite">Cargando catálogo...</p>
+          <label for="orden-productos">Ordenar por</label>
+          <select id="orden-productos">
+            <option value="default">Recomendados</option>
+            <option value="menor">Menor precio</option>
+            <option value="mayor">Mayor precio</option>
+            <option value="nombre">Nombre</option>
+          </select>
+        </div>
+        <div id="lista-productos" class="productos catalogo" aria-live="polite">
+          <p>Estamos buscando los productos...</p>
+        </div>
+      </section>
+      <section class="contenedor seccion-api" aria-labelledby="api-titulo">
+        <p class="etiqueta">EQUIPAMIENTO PROFESIONAL</p>
+        <h2 id="api-titulo">Máquinas de gimnasio</h2>
+        <p class="texto-secundario">
+          Equipamiento profesional de musculación y cardio para tu gimnasio o
+          espacio de entrenamiento.
+        </p>
+        <div id="lista-api" class="productos" aria-live="polite">
+          <p>Cargando máquinas...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <a class="logo" href="index.html">ANTIF<span>.</span></a>
+        <p>Accesorios deportivos para entrenar a tu manera.</p>
+      </div>
+      <div>
+        <p>Explorá</p>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div>
+        <p>Contacto</p>
+        <a href="contacto.html">Escribinos</a>
+        <span>Buenos Aires, Argentina</span>
+      </div>
+      <small>© <span id="anio">2026</span> ANTIF. </small>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contactate con ANTIF para realizar consultas sobre nuestros productos deportivos."
+    />
+    <meta
+      name="keywords"
+      content="accesorios deportivos, gimnasio, mancuernas, pesas, entrenamiento, fitness, ANTIF, Buenos Aires"
+    />
+    <meta name="author" content="ANTIF" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="ANTIF | Contacto" />
+    <meta
+      property="og:description"
+      content="Contactate con ANTIF para realizar consultas sobre nuestros productos deportivos."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#111411" />
+    <title>ANTIF | Contacto</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏋️</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="saltear" href="#contenido">Saltar al contenido</a>
+    <header>
+      <a class="logo" href="index.html" aria-label="ANTIF, ir al inicio"
+        >ANTIF<span>.</span></a
+      >
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="index.html#resenas">Reseñas</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li>
+            <a class="activo" aria-current="page" href="contacto.html"
+              >Contacto</a
+            >
+          </li>
+          <li>
+            <a class="enlace-carrito" href="carrito.html"
+              >Carrito
+              <span
+                class="contador-carrito"
+                aria-label="0 productos en el carrito"
+                >0</span
+              ></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="titulo-pagina">
+        <p class="etiqueta">ESTAMOS PARA AYUDARTE</p>
+        <h1>Contacto</h1>
+        <p>¿Tenés alguna consulta? Escribinos.</p>
+      </section>
+      <section class="contenedor contacto">
+        <div>
+          <p class="etiqueta">HABLEMOS</p>
+          <h2>Mandanos un mensaje.</h2>
+          <p>
+            Completá el formulario con tu consulta y te responderemos a la
+            brevedad.
+          </p>
+          <div class="dato-contacto">
+            <strong>ANTIF</strong>
+            <span>Accesorios deportivos</span>
+            <span>Buenos Aires, Argentina</span>
+          </div>
+          <div class="mapa">
+            <iframe
+              src="https://www.google.com/maps?q=Obelisco,+Buenos+Aires,+Argentina&output=embed"
+              title="Mapa de ubicación de ANTIF en Buenos Aires"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+        
+        <form
+          id="form-contacto"
+          action="https://formspree.io/f/xzegprgk"
+          method="POST"
+          novalidate
+        >
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre"
+            autocomplete="name"
+            required
+            minlength="2"
+            aria-describedby="error-nombre"
+          />
+          <span id="error-nombre" class="error-campo" aria-live="polite"></span>
+
+          <label for="email">Correo electrónico</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="nombre@correo.com"
+            autocomplete="email"
+            required
+            aria-describedby="error-email"
+          />
+          <span id="error-email" class="error-campo" aria-live="polite"></span>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="5"
+            placeholder="Escribí tu mensaje..."
+            required
+            minlength="10"
+            aria-describedby="error-mensaje"
+          ></textarea>
+          <span
+            id="error-mensaje"
+            class="error-campo"
+            aria-live="polite"
+          ></span>
+
+          <button class="boton" type="submit">Enviar mensaje</button>
+          <p id="estado-formulario" class="mensaje" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <a class="logo" href="index.html">ANTIF<span>.</span></a>
+        <p>Accesorios deportivos para entrenar a tu manera.</p>
+      </div>
+      <div>
+        <p>Explorá</p>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div>
+        <p>Contacto</p>
+        <a href="contacto.html">Escribinos</a>
+        <span>Buenos Aires, Argentina</span>
+      </div>
+      <small>© <span id="anio">2026</span> ANTIF.</small>
+    </footer>
+  </body>
+</html>
