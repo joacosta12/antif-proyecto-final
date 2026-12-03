@@ -14,4 +14,4 @@ El sitio permite explorar el catálogo de productos propios de ANTIF y máquinas
 
 ## Sitio publicado
 
-Podés ver la página funcionando acá: [Ver web de ANTIF](https://TU_USUARIO.github.io/TU_REPOSITORIO/)
+Podés ver la página funcionando acá: [Ver web de ANTIF](https://joacosta12.github.io/antif-proyecto-final/)
