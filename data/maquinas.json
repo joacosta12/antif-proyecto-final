@@ -1,0 +1,58 @@
+[
+  {
+    "id": "maq-1",
+    "titulo": "Prensa de piernas 45°",
+    "descripcion": "Estructura reforzada de acero para entrenamiento pesado de cuádriceps, glúteos e isquiotibiales.",
+    "precio": 2650000,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkA-66d0Xaf0CPqg20DHENaySP3hNqTT5eZk6hASP9D-3RF6Som2kBML0&s=10"
+  },
+  {
+    "id": "maq-2",
+    "titulo": "Polea doble regulable cruzada",
+    "descripcion": "Estación multifunción con torres de lingotes integradas, poleas ajustables en altura y agarres.",
+    "precio": 3450000,
+    "imagen": "https://ironside.com.ar/cdn/shop/files/MaquinasFuerza_Poleas-PoleaDobleAjustableIRONSIDELuxe-Negro-8.png?v=1765253827"
+  },
+  {
+    "id": "maq-3",
+    "titulo": "Cinta de correr profesional",
+    "descripcion": "Motor de alto rendimiento, inclinación electrónica regulable y consola digital de métricas.",
+    "precio": 2890000,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHoMKN5smEJEcsn5BHb21WrjpOLmDXtWwRZR_i-UcNoQ&s=10"
+  },
+  {
+    "id": "maq-4",
+    "titulo": "Banco multiangular reforzado",
+    "descripcion": "Respaldo regulable en 7 posiciones para press plano, inclinado, declinado y hombro.",
+    "precio": 390000,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE3KO1AgKinaIuE18CqRiuVmyjSvod6IlrE3vveKhJow&s=10"
+  },
+  {
+    "id": "maq-5",
+    "titulo": "Jaula de potencia con barra de dominadas",
+    "descripcion": "Rack estructural con soportes J-Hook, barras de seguridad y barra fija para dominadas.",
+    "precio": 1150000,
+    "imagen": "https://acdn-us.mitiendanube.com/stores/001/622/472/products/power-rack-bsfit-0b80f96faa1841c54b17513096669278-640-0.webp"
+  },
+  {
+    "id": "maq-6",
+    "titulo": "Sillón de cuádriceps y femorales",
+    "descripcion": "Máquina dual de carga a discos con rodillos acolchados de alta densidad y ajuste anatómico.",
+    "precio": 1380000,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_670390-MLA114984718512_082026-O.webp"
+  },
+  {
+    "id": "maq-7",
+    "titulo": "Bicicleta fija de spinning",
+    "descripcion": "Volante de inercia de 20 kg, resistencia magnética silenciosa y asiento ergonómico regulable.",
+    "precio": 680000,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_760886-MLA107014855417_022026-O.webp"
+  },
+  {
+    "id": "maq-8",
+    "titulo": "Máquina guiada multifunción (Smith)",
+    "descripcion": "Barra guiada con rodamientos lineales de precisión y topes de seguridad multipunto.",
+    "precio": 2950000,
+    "imagen": "https://akonfitness.com/cdn/shop/files/JAULARAGNAR_MULTIPOWER2026psbArtboard1copy12.jpg?v=1779369270&width=1214"
+  }
+]
